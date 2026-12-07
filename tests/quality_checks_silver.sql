@@ -591,11 +591,6 @@ CREATE TABLE silver.crm_sales_details (
 ===================================================================
 -- Qality check of the Silver Table
 
-SELECT
-*
-FROM silver.crm_sales_details
-WHERE sls_order_dt > sls_ship_dt OR sls_order_dt > sls_due_dt;
-
 -- Check for Invalid Date Orders	
 SELECT
 *
