@@ -7,7 +7,6 @@ The objective of this project is to develop a modern data warehouse using SQL Se
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 Designed as a portfolio project highlights industry best practices in data engineering and analytics.
 
-
 ## Dataset
 
 The project uses data from two source systems:  
@@ -15,7 +14,6 @@ The project uses data from two source systems:
 - CRM (Customer Relationship Management): Contains customer-related data and information about customer interactions.
 The source datasets are provided in CSV format and are used as input for the ETL process.
 The source datasets are included in the repository under the datasets/ directory.
-
 
 ## Tools & Technologies  
 To run this project, the following tools and resources are required:  
@@ -32,17 +30,9 @@ To run this project, the following tools and resources are required:
 6. **Gold Layer**: View Creation and Data Transformation. Combine both sources into a single, user-friendly data model designed for analytical queries.
 7. **Documentation**: Provide clear documentation of the data model to support both business stakeholders and analytics teams.
 
-
-#### Project Files
-
+## Project Files
 
 
----
-
-
-
-
----
 
 ## License
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
