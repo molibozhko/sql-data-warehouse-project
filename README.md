@@ -33,11 +33,11 @@ To run this project, the following tools and resources are required:
 ## Project Files
 
 - `datasets`
-  - `source_crm` - folder with csv files of CRM databases
+  - `source_crm` - 	folder containing CRM source CSV files.
     - `cust_info`
     - `prd_info`
     - `sales_details`
-  - `source_erp` - folder with csv files of ERP databases
+  - `source_erp` - folder containing ERP source CSV files.
     - `CUST_AZ12`
     - `LOC_A101`
     - `PX_CAT_G1V2`
@@ -45,18 +45,17 @@ To run this project, the following tools and resources are required:
   - `data_catalog.md` - documents the structure of the final Gold Layer.
 - `scripts`
   - `bronze`
-    - `ddl_bronze.sql` - creation tables in the 'bronze' schema
-    - `proc_load_bronze.sql` - stored procedure loads data into the 'bronze' schema from external CSV files.
+    - `ddl_bronze.sql` - creates tables in the 'bronze' schema
+    - `proc_load_bronze.sql` - stored procedure that loads data into the 'bronze' schema from external CSV files.
   - `silver`
-    - `ddl_silver.sql` - creation tables in the 'silver' schema
-    - `proc_load_silver.sql` - stored procedure performs the ETL process to insert the 'silver" schema tables from the 'bronze' schema.
-  - `gold`
-    - `ddl_gold.sql` - creation views for the Gold layer in the data warehouse with final dimension and fact tables (Star Schema).
-  - `init_database.sql` - creation database named 'DataWarehouse' and schemas: 'bronze', 'silver', and 'gold'.
+    - `ddl_silver.sql` - creates tables in the 'silver' schema.
+    - `proc_load_silver.sql` - stored procedure that transforms and loads data from the 'bronze' to the 'silver' schema.
+    - `ddl_gold.sql` - creates views in the Gold layer with final dimension and fact tables (Star Schema).
+  - `init_database.sql` - creates database named 'DataWarehouse' and schemas: 'bronze', 'silver', and 'gold'.
 -  `tests`
     - `quality_checks_silver.sql` - performs various quality checks for data consistency, accuracy, and standardization across the 'silver' schemas.
     - `quality_checks_gold.sql` - performs quality checks to validate the integrity, consistency, and accuracy of the Gold Layer.
-- `README.md` - information about project and the structure of the repository.
+- `README.md` - project overview and repository structure.
 - `LICENCE` - this project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
 
 
