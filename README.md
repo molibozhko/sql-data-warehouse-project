@@ -7,7 +7,6 @@ The objective of this project is to develop a modern data warehouse using SQL Se
 These insights empower stakeholders with key business metrics, enabling strategic decision-making.
 Designed as a portfolio project highlights industry best practices in data engineering and analytics.
 
----
 
 ## Dataset
 
