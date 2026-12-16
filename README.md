@@ -1,11 +1,16 @@
 # Data Warehouse and Analytics Project
 
 Welcome to the Data Warehouse and Analytics Project repository! :rocket:  
-This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights. Designed as a portfolio project highlights industry best practices in data engineering and analytics.
+This project demonstrates a comprehensive data warehousing and analytics solution, from building a data warehouse to generating actionable insights.  
+Designed as a portfolio project highlights industry best practices in data engineering and analytics.
 
 ---
 
-## Project Requirements :star:
+## Project Requirements :star:  
+To run this project, the following tools and resources are required:  
+- SQL Server: Database engine used to create and manage the Data Warehouse.
+- SQL Server Management Studio (SSMS): Environment for executing SQL scripts and managing the database.
+- Dataset: Source files required for data loading and transformation.
 
 ### Building the Data Warehouse (Data Engineering)
 
