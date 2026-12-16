@@ -10,7 +10,7 @@ Designed as a portfolio project highlights industry best practices in data engin
 To run this project, the following tools and resources are required:  
 - SQL Server: Database engine used to create and manage the Data Warehouse.
 - SQL Server Management Studio (SSMS): Environment for executing SQL scripts and managing the database.
-- Dataset: Source files required for data loading and transformation.
+- ERP and CRM Datasets: Source data extracted from ERP (Enterprise Resource Planning) and CRM (Customer Relationship Management) systems, used for loading and transforming data in the Data Warehouse.
 
 ### Building the Data Warehouse (Data Engineering)
 
